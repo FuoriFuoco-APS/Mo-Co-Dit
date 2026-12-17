@@ -1,0 +1,10 @@
+{
+  "version": "f7623dc11feb48c0bd12e57169f78dd691c248d092cd399c397d96bb2844732a",
+  "source_sha256": "2e85b53fe13212f81fd7331cbfebc569c00e9e00941e6f1266d9470f15e21971",
+  "schema_version": 1,
+  "database_file": "dictionary-f7623dc11feb48c0bd12e57169f78dd691c248d092cd399c397d96bb2844732a.sqlite.gz",
+  "entries": 54839,
+  "pairs": 14335,
+  "size_bytes": 15360371,
+  "uncompressed_size_bytes": 38469632
+}

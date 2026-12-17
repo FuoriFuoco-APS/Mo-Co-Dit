@@ -1,0 +1,24 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Fuorifuoco APS — badge circolare, sfondo trasparente</title>
+  <desc>Logo circolare di Fuorifuoco APS senza sfondo: simbolo bokeh a tre cerchi sopra il nome dell'associazione</desc>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&amp;family=Inter:wght@500&amp;display=swap');
+      .word { font-family: 'Fraunces', Georgia, serif; font-weight: 500; }
+      .sigla { font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 500; }
+    </style>
+  </defs>
+
+  <g transform="translate(170,140) scale(2.889)">
+    <circle cx="24" cy="46" r="22" fill="#FF5A2E" opacity="0.85"/>
+    <circle cx="52" cy="26" r="16" fill="#1FC4A5" opacity="0.85"/>
+    <circle cx="66" cy="54" r="11" fill="#FFC93C" opacity="0.9"/>
+  </g>
+
+  <text x="300" y="421" text-anchor="middle" class="word" font-size="60">
+    <tspan fill="#1C1B19">fuori</tspan><tspan fill="#FF5A2E">f</tspan><tspan fill="#1C1B19">uoco</tspan>
+  </text>
+
+  <text x="300" y="476" text-anchor="middle" class="sigla" font-size="30" letter-spacing="6" fill="#66645F">aps</text>
+
+</svg>
